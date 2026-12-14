@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ff758c">
+    <title>لوحة تحكم - مدرستك بتحبك</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-page">
+
+    <main class="admin-container">
+
+        <div class="admin-card">
+            <h1>❤️ لوحة تحكم مدرستك بتحبك</h1>
+            <h2>🎁 إدارة الهدايا والجوائز</h2>
+
+            <form id="add-form">
+                <input
+                    type="text"
+                    id="newItem"
+                    placeholder="اكتب اسم الهدية الجديدة..."
+                    maxlength="150"
+                    required
+                >
+
+                <button type="submit" class="add-btn">
+                    ➕ إضافة هدية
+                </button>
+            </form>
+
+            <p id="status-message" class="status-message" aria-live="polite"></p>
+        </div>
+
+        <div class="admin-card">
+            <h2>📋 قائمة الهدايا</h2>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="🔍 ابحث عن هدية..."
+            >
+
+            <div class="count" id="count"></div>
+
+            <div id="itemsList"></div>
+        </div>
+
+        <div class="admin-card">
+            <h2>🎲 تجربة اختيار جائزة عشوائية</h2>
+
+            <button id="test-btn" class="test-btn">
+                اختيار جائزة عشوائية 🎉
+            </button>
+
+            <div class="result" id="result">
+                الجائزة ستظهر هنا ❤️
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <h2>⚙️ إعدادات</h2>
+
+            <button id="reset-btn" class="delete-btn reset-btn">
+                إعادة القائمة الأصلية
+            </button>
+
+            <a href="index.html" class="visitor-link">
+                👁️ مشاهدة صفحة الزوار
+            </a>
+
+            <p class="notice">
+                يتم حفظ التعديلات تلقائياً على هذا المتصفح.
+            </p>
+        </div>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
